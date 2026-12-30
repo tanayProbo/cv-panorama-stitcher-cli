@@ -3,6 +3,7 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.8%2B-5C3EE8?logo=opencv&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-00C853?logo=github)](https://tanayprobo.github.io/cv-panorama-stitcher-cli/)
 
 > **ORB feature-matching and RANSAC homography visualizer for live frame-to-frame stitching.**
 
@@ -13,6 +14,13 @@ Category: **Computational Photography & Geometry**
 - Extracts ORB keypoints and matches descriptors with Lowe's ratio test
 - Visualizes top inlier feature correspondences across overlapping views
 - Clean educational & practical homography pipeline
+
+
+## Live Web Deployment
+
+Run directly in your browser (webcam, image upload, or built-in animated demo — zero install):
+
+👉 **https://tanayprobo.github.io/cv-panorama-stitcher-cli/**
 
 ## Installation
 
