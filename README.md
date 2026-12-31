@@ -1,12 +1,12 @@
 # cv-panorama-stitcher-cli
 
-Corner keypoint extractor and patch correspondence matcher.
+Feature-matching viewer with shutter lock and drag-pan alignment.
 
 Live deployment: https://tanayprobo.github.io/cv-panorama-stitcher-cli/
 
-## Web (Full-Window)
+## Web (Full-Window Interactive)
 
-Open the deployment URL above in a modern browser. Runs client-side with zero external dependencies using live camera (`Camera` / `Flip` / `Mirror`), image/video upload (or drag-and-drop), or a built-in domain-matched physics simulation (`Sim`).
+Open the deployment URL above in a modern browser. Runs client-side with zero external dependencies using live camera (`Camera` / `Flip` / `Mirror`), image/video upload (or drag-and-drop), or a built-in domain-matched physics simulation (`Sim`). Interact directly with webcam motion, mouse/touch clicks, drags, scroll wheel, and synthesized WebAudio.
 
 - `H`: Toggle HUD visibility
 - `Space`: Hold to compare raw input
@@ -34,7 +34,7 @@ python main.py --sim --save-frame output.png --max-frames 30
 
 CLI controls:
 
-- `r`: Lock reference frame
+- `r`: Lock ref
 - `f`: Toggle fullscreen
 - `s`: Save snapshot PNG
 - `q` / `Esc`: Quit
